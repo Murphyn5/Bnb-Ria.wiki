@@ -115,3 +115,4 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Clicking the "Delete" button on a review will open a confirmation modal popup window that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to delete this review?", a Red button: "Yes (Delete Review)", and a Dark grey button: "No (Keep Review)".
 * Clicking the "Delete" button on a review should not delete the review. Clicking the "Yes (Delete Review)" button in the confirmation modal should delete the review.
 * After a review is deleted, it should be removed from the review list in the review management page and in the spot's detail page. No refresh should be necessary.
+# Wireframes
