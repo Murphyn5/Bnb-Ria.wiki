@@ -9,9 +9,7 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Each spot tile in the tile list should have the price for the spot followed by the label "night".
 * Clicking any part of the spot tile should navigate to that spot's detail page.
 ## WireFrame
-![Screen Shot 2023-02-10 at 2 49 46 PM](https://user-images.githubusercontent.com/63930644/218215726-35a9aed5-4436-416d-adfa-2a44a5486faa.png)
-
-
+![Screen Shot 2023-02-10 at 2 50 34 PM](https://user-images.githubusercontent.com/63930644/218215964-43b85b44-7acf-470f-bddf-43a991f67098.png)
 # Feature: View Spot Details
 ## User Stories
 * As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
@@ -25,6 +23,8 @@ On the landing page of the site, I should see a tile list of all the spots.
 * On the spot's detail page, the following information should be present: a Heading <spot name>, Location: <city>, <state>, <country>, Images (1 large image and 4 small images), Text: Hosted by <first name>, <last name>, Paragraph: <description>, and the callout information box on the right, below the images.
 * The callout information box on the right of the spot's detail page should state the price for the spot followed by the label "night", and have a "Reserve" button.
 * When the "Reserve" button on the spot's detail page is clicked, it should open an alert with the text "Feature coming soon".
+## WireFrame
+![Screen Shot 2023-02-10 at 2 51 05 PM](https://user-images.githubusercontent.com/63930644/218216126-192405f7-2b30-42aa-9347-42d80424eff3.png)
 # Feature: View Rating and Reviews
 ## User Stories
 * As a site visitor or authenticated user, when viewing the home page, I want to see the rating of each spot (average rounded to 1 decimal place).
@@ -43,6 +43,8 @@ On the landing page of the site, I should see a tile list of all the spots.
 * When viewing the spot's detail page, show a list of the reviews for the spot below the spot's information with the newest reviews at the top, and the oldest reviews at the bottom.
 * Each review in the review list must include: The reviewer's first name, the month and the year that the review was posted (e.g. December 2022), and the review comment text.
 * If no reviews have been posted yet and the current user is logged-in and is NOT the owner of the spot, replace the reviews list with the text "Be the first to post a review!"
+## WireFrame
+
 # Feature: Create a New Spot
 ## User Stories
 * As an authenticated user, I want to create a spot to include in the listings.
