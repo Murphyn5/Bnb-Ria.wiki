@@ -94,24 +94,24 @@ On the landing page of the site, I should see a tile list of all the spots.
 * As an authenticated user, I want to update a spot I created.
 * NOTE:
 * > The image update on a spot is not required for MVP.
-Acceptance Criteria
-Clicking "Update" on one of the spot tiles on the spot management page navigates the user to the update spot form which looks like the same as the create a new spot form, but pre-populated with the values stored in the database for the spot that was clicked, the title changed to "Update your Spot", and with a submit button text of "Update your Spot". Image URL inputs on the update spot form are optional for MVP.
-Navigating to the update spot form as a user who is logged-in but does not own the spot or as a user who is not logged-in will not show the update spot form and automatically navigate the user to the landing page.
-When the update form submission is successful, the user is navigated to the updated spot's details page.
-The updated spot's detail page should display the updated information. No refresh should be necessary.
-Feature: Delete a Spot
-User Stories
-As an authenticated user, I want to delete a spot I created.
-As an authenticated user, I want to be prompted to confirm deleting a spot before it happens.
-Acceptance Criteria
-Clicking "Delete" on one of the spot tiles on the spot management page opens a confirmation modal popup that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to remove this spot?", a Red button: "Yes (Delete Spot)", and a Dark grey button: "No (Keep Spot)".
-After a spot is deleted, it should be removed from the spot list in the spot management page and in the landing page. No refresh should be necessary.
-Feature: Delete a Review
-User Stories
-As an authenticated user, I want to be able to delete a review I posted.
-Acceptance Criteria
-On a review that the logged-in user has posted, there should be a "Delete" button below the review's comment.
-On a review that the logged-in user did NOT post, the "Delete" button should be hidden.
-Clicking the "Delete" button on a review will open a confirmation modal popup window that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to delete this review?", a Red button: "Yes (Delete Review)", and a Dark grey button: "No (Keep Review)".
-Clicking the "Delete" button on a review should not delete the review. Clicking the "Yes (Delete Review)" button in the confirmation modal should delete the review.
-After a review is deleted, it should be removed from the review list in the review management page and in the spot's detail page. No refresh should be necessary.
+## Acceptance Criteria
+* Clicking "Update" on one of the spot tiles on the spot management page navigates the user to the update spot form which looks like the same as the create a new spot form, but pre-populated with the values stored in the database for the spot that was clicked, the title changed to "Update your Spot", and with a submit button text of "Update your Spot". Image URL inputs on the update spot form are optional for MVP.
+* Navigating to the update spot form as a user who is logged-in but does not own the spot or as a user who is not logged-in will not show the update spot form and automatically navigate the user to the landing page.
+* When the update form submission is successful, the user is navigated to the updated spot's details page.
+* The updated spot's detail page should display the updated information. No refresh should be necessary.
+# Feature: Delete a Spot
+## User Stories
+* As an authenticated user, I want to delete a spot I created.
+* As an authenticated user, I want to be prompted to confirm deleting a spot before it happens.
+## Acceptance Criteria
+* Clicking "Delete" on one of the spot tiles on the spot management page opens a confirmation modal popup that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to remove this spot?", a Red button: "Yes (Delete Spot)", and a Dark grey button: "No (Keep Spot)".
+* After a spot is deleted, it should be removed from the spot list in the spot management page and in the landing page. No refresh should be necessary.
+# Feature: Delete a Review
+## User Stories
+* As an authenticated user, I want to be able to delete a review I posted.
+## Acceptance Criteria
+* On a review that the logged-in user has posted, there should be a "Delete" button below the review's comment.
+* On a review that the logged-in user did NOT post, the "Delete" button should be hidden.
+* Clicking the "Delete" button on a review will open a confirmation modal popup window that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to delete this review?", a Red button: "Yes (Delete Review)", and a Dark grey button: "No (Keep Review)".
+* Clicking the "Delete" button on a review should not delete the review. Clicking the "Yes (Delete Review)" button in the confirmation modal should delete the review.
+* After a review is deleted, it should be removed from the review list in the review management page and in the spot's detail page. No refresh should be necessary.
