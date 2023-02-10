@@ -1,5 +1,5 @@
-## # Welcome to the Bnb-RiA wiki!
+# Welcome to the Bnb-RiA wiki!
 
-# Live Project
+## Live Project
 
 [Bnb-RiA](https://authenticate-me-g9po.onrender.com/)
