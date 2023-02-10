@@ -8,6 +8,10 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Each spot tile in the tile list should have a star rating of "New" (if there are no review for that spot) or the average star rating of the spot as a decimal.
 * Each spot tile in the tile list should have the price for the spot followed by the label "night".
 * Clicking any part of the spot tile should navigate to that spot's detail page.
+## WireFrame
+![Screen Shot 2023-02-10 at 2 49 46 PM](https://user-images.githubusercontent.com/63930644/218215726-35a9aed5-4436-416d-adfa-2a44a5486faa.png)
+
+
 # Feature: View Spot Details
 ## User Stories
 * As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
