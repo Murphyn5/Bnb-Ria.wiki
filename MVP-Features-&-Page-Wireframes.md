@@ -1,22 +1,22 @@
 # Feature: Landing Page - List of All Spots
 ## User Stories
-* [ ] As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
+* As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
 ## Acceptance Criteria
 On the landing page of the site, I should see a tile list of all the spots.
-* [x] Each spot tile in the tile list should have a thumbnail image.
+* Each spot tile in the tile list should have a thumbnail image.
 * Each spot tile in the tile list should have the name of the spot.
 * Each spot tile in the tile list should have a star rating of "New" (if there are no review for that spot) or the average star rating of the spot as a decimal.
 * Each spot tile in the tile list should have the price for the spot followed by the label "night".
 * Clicking any part of the spot tile should navigate to that spot's detail page.
-Feature: View Spot Details
-User Stories
-As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
-The location, with the country
-1-5 spot images
-The host's name
-A description
-The price
-NOTE: Ratings and reviews will be covered in a separate feature.
+# Feature: View Spot Details
+## User Stories
+* As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
+* * The location, with the country
+* * 1-5 spot images
+* * The host's name
+* * A description
+* * The price
+* NOTE: Ratings and reviews will be covered in a separate feature.
 Acceptance Criteria
 On the spot's detail page, the following information should be present: a Heading <spot name>, Location: <city>, <state>, <country>, Images (1 large image and 4 small images), Text: Hosted by <first name>, <last name>, Paragraph: <description>, and the callout information box on the right, below the images.
 The callout information box on the right of the spot's detail page should state the price for the spot followed by the label "night", and have a "Reserve" button.
