@@ -8,7 +8,7 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Each spot tile in the tile list should have a star rating of "New" (if there are no review for that spot) or the average star rating of the spot as a decimal.
 * Each spot tile in the tile list should have the price for the spot followed by the label "night".
 * Clicking any part of the spot tile should navigate to that spot's detail page.
-## WireFrame
+## Wireframe
 ![Screen Shot 2023-02-10 at 2 50 34 PM](https://user-images.githubusercontent.com/63930644/218215964-43b85b44-7acf-470f-bddf-43a991f67098.png)
 # Feature: View Spot Details
 ## User Stories
@@ -23,7 +23,7 @@ On the landing page of the site, I should see a tile list of all the spots.
 * On the spot's detail page, the following information should be present: a Heading <spot name>, Location: <city>, <state>, <country>, Images (1 large image and 4 small images), Text: Hosted by <first name>, <last name>, Paragraph: <description>, and the callout information box on the right, below the images.
 * The callout information box on the right of the spot's detail page should state the price for the spot followed by the label "night", and have a "Reserve" button.
 * When the "Reserve" button on the spot's detail page is clicked, it should open an alert with the text "Feature coming soon".
-## WireFrame
+## Wireframe
 ![Screen Shot 2023-02-10 at 3 06 12 PM](https://user-images.githubusercontent.com/63930644/218219158-a332dc76-865f-4cd0-9bc1-1b9a81792fed.png)
 # Feature: View Rating and Reviews
 ## User Stories
@@ -43,7 +43,7 @@ On the landing page of the site, I should see a tile list of all the spots.
 * When viewing the spot's detail page, show a list of the reviews for the spot below the spot's information with the newest reviews at the top, and the oldest reviews at the bottom.
 * Each review in the review list must include: The reviewer's first name, the month and the year that the review was posted (e.g. December 2022), and the review comment text.
 * If no reviews have been posted yet and the current user is logged-in and is NOT the owner of the spot, replace the reviews list with the text "Be the first to post a review!"
-## WireFrame
+## Wireframe
 ![Screen Shot 2023-02-10 at 3 07 03 PM](https://user-images.githubusercontent.com/63930644/218219239-ec0f18e6-b4ca-48cf-83c5-2014581f7ee3.png)
 # Feature: Create a New Spot
 ## User Stories
@@ -83,6 +83,12 @@ On the landing page of the site, I should see a tile list of all the spots.
 * When the review is successfully created, the newly created review should show up at the bottom of the reviews list.
 * When the review is successfully created, the average star rating and review summary info should be updated in both places.
 * Closing the model resets any errors and clears all data entered. Once it reopens, it must be in the default state (no errors, empty inputs, button disabled).
+##Wireframe
+![Screen Shot 2023-02-10 at 3 09 27 PM](https://user-images.githubusercontent.com/63930644/218219460-8207aba7-f192-42ae-a8db-5e883abd1308.png)
+![Screen Shot 2023-02-10 at 3 09 39 PM](https://user-images.githubusercontent.com/63930644/218219481-2eaa2fe2-c5b5-404f-8612-0f5afaff93ef.png)
+![Screen Shot 2023-02-10 at 3 09 49 PM](https://user-images.githubusercontent.com/63930644/218219496-c389f9d7-51c6-40d9-a2ae-f8bb611248a8.png)
+![Screen Shot 2023-02-10 at 3 10 00 PM](https://user-images.githubusercontent.com/63930644/218219514-2f1e01c7-9bda-4899-99d1-81a847c94d9d.png)
+![Screen Shot 2023-02-10 at 3 10 21 PM](https://user-images.githubusercontent.com/63930644/218219552-0c0a04ac-46ad-4d44-b5ca-d279112dd6f8.png)
 # Feature: Manage Spots
 ## User Stories
 * As an authenticated user, I want to be able to view the spots I have posted in one place.
@@ -95,6 +101,8 @@ On the landing page of the site, I should see a tile list of all the spots.
 * If no spots have been posted yet by the user, show a "Create a New Spot" link, which links to the new spot form page, instead of the spot list.
 * The spot management page should contain a spot tile list similar to the one in the landing page (thumbnail image, location, rating, price).
 * Each spot in the spot tile list on the spot management page should contain an additional two buttons, "Update" and "Delete" buttons, to the right of the price.
+##Wireframe
+![Screen Shot 2023-02-10 at 3 11 02 PM](https://user-images.githubusercontent.com/63930644/218219622-dd769fe7-e024-4d1c-8999-524d92128a17.png)
 # Feature: Update a Spot
 ## User Stories
 * As an authenticated user, I want to update a spot I created.
@@ -105,6 +113,10 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Navigating to the update spot form as a user who is logged-in but does not own the spot or as a user who is not logged-in will not show the update spot form and automatically navigate the user to the landing page.
 * When the update form submission is successful, the user is navigated to the updated spot's details page.
 * The updated spot's detail page should display the updated information. No refresh should be necessary.
+##Wireframe
+![Screen Shot 2023-02-10 at 3 11 41 PM](https://user-images.githubusercontent.com/63930644/218219681-cfec682b-bc51-4ab4-bc33-3ba0c2fb7f54.png)
+![Screen Shot 2023-02-10 at 3 11 52 PM](https://user-images.githubusercontent.com/63930644/218219705-94cf0d3a-7cd4-4b58-bbfa-bc47de73e68a.png)
+![Screen Shot 2023-02-10 at 3 12 10 PM](https://user-images.githubusercontent.com/63930644/218219737-cdd05a95-39fd-4eb5-9c7a-ca9e7f9c8e87.png)
 # Feature: Delete a Spot
 ## User Stories
 * As an authenticated user, I want to delete a spot I created.
@@ -112,6 +124,9 @@ On the landing page of the site, I should see a tile list of all the spots.
 ## Acceptance Criteria
 * Clicking "Delete" on one of the spot tiles on the spot management page opens a confirmation modal popup that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to remove this spot?", a Red button: "Yes (Delete Spot)", and a Dark grey button: "No (Keep Spot)".
 * After a spot is deleted, it should be removed from the spot list in the spot management page and in the landing page. No refresh should be necessary.
+##WireFrame
+![Screen Shot 2023-02-10 at 3 12 45 PM](https://user-images.githubusercontent.com/63930644/218219819-35b17a3d-803b-4db5-ac1f-77f6efbf2807.png)
+![Screen Shot 2023-02-10 at 3 12 59 PM](https://user-images.githubusercontent.com/63930644/218219846-aa7969f3-3b29-4f8d-8780-329ecf4b69a4.png)
 # Feature: Delete a Review
 ## User Stories
 * As an authenticated user, I want to be able to delete a review I posted.
@@ -121,4 +136,8 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Clicking the "Delete" button on a review will open a confirmation modal popup window that should contain: a Title: "Confirm Delete", a Message: "Are you sure you want to delete this review?", a Red button: "Yes (Delete Review)", and a Dark grey button: "No (Keep Review)".
 * Clicking the "Delete" button on a review should not delete the review. Clicking the "Yes (Delete Review)" button in the confirmation modal should delete the review.
 * After a review is deleted, it should be removed from the review list in the review management page and in the spot's detail page. No refresh should be necessary.
-# Wireframes
+##Wireframe
+![Screen Shot 2023-02-10 at 3 13 26 PM](https://user-images.githubusercontent.com/63930644/218219884-57e291f2-b84b-4a13-ab16-c6bc0495c16f.png)
+![Screen Shot 2023-02-10 at 3 13 39 PM](https://user-images.githubusercontent.com/63930644/218219911-7e3a0a18-8d49-410a-8c29-451f5002c9ac.png)
+![Screen Shot 2023-02-10 at 3 13 50 PM](https://user-images.githubusercontent.com/63930644/218219925-434cf897-b24b-4bd6-99ac-00a5da4c3401.png)
+
