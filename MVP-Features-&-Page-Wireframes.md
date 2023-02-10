@@ -63,6 +63,12 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Validation messages must show at the top of the form or under each field with an error if the user tries to submit an incomplete form. Examples: a Required Field: " is required" (e.g. "Price per night is required", etc.), a Description Min Length: "Description needs 30 or more characters". Out of the five image URL inputs, only the first Image URL input (the Preview Image URL) is required.
 * When a spot is successfully created, the user should automatically be navigated to the new spot's detail page.
 * Navigating away and back to the create spot form form resets any errors and clears all data entered, so it displays in the default state (no errors, empty inputs, button disabled).
+##Wireframe
+![Screen Shot 2023-02-10 at 3 09 27 PM](https://user-images.githubusercontent.com/63930644/218219460-8207aba7-f192-42ae-a8db-5e883abd1308.png)
+![Screen Shot 2023-02-10 at 3 09 39 PM](https://user-images.githubusercontent.com/63930644/218219481-2eaa2fe2-c5b5-404f-8612-0f5afaff93ef.png)
+![Screen Shot 2023-02-10 at 3 09 49 PM](https://user-images.githubusercontent.com/63930644/218219496-c389f9d7-51c6-40d9-a2ae-f8bb611248a8.png)
+![Screen Shot 2023-02-10 at 3 10 00 PM](https://user-images.githubusercontent.com/63930644/218219514-2f1e01c7-9bda-4899-99d1-81a847c94d9d.png)
+![Screen Shot 2023-02-10 at 3 10 21 PM](https://user-images.githubusercontent.com/63930644/218219552-0c0a04ac-46ad-4d44-b5ca-d279112dd6f8.png)
 # Feature: Post a Review
 ##  User Stories
 * As an authenticated user, when viewing a spot's details, I want to leave a review about that spot.
@@ -84,12 +90,12 @@ On the landing page of the site, I should see a tile list of all the spots.
 * When the review is successfully created, the average star rating and review summary info should be updated in both places.
 * Closing the model resets any errors and clears all data entered. Once it reopens, it must be in the default state (no errors, empty inputs, button disabled).
 ##Wireframe
-![Screen Shot 2023-02-10 at 3 09 27 PM](https://user-images.githubusercontent.com/63930644/218219460-8207aba7-f192-42ae-a8db-5e883abd1308.png)
-![Screen Shot 2023-02-10 at 3 09 39 PM](https://user-images.githubusercontent.com/63930644/218219481-2eaa2fe2-c5b5-404f-8612-0f5afaff93ef.png)
-![Screen Shot 2023-02-10 at 3 09 49 PM](https://user-images.githubusercontent.com/63930644/218219496-c389f9d7-51c6-40d9-a2ae-f8bb611248a8.png)
-![Screen Shot 2023-02-10 at 3 10 00 PM](https://user-images.githubusercontent.com/63930644/218219514-2f1e01c7-9bda-4899-99d1-81a847c94d9d.png)
-![Screen Shot 2023-02-10 at 3 10 21 PM](https://user-images.githubusercontent.com/63930644/218219552-0c0a04ac-46ad-4d44-b5ca-d279112dd6f8.png)
-# Feature: Manage Spots
+![Screen Shot 2023-02-10 at 3 15 14 PM](https://user-images.githubusercontent.com/63930644/218220063-04b724c9-94fc-4efe-bfb1-73aeac27eb18.png)
+![Screen Shot 2023-02-10 at 3 15 34 PM](https://user-images.githubusercontent.com/63930644/218220104-d5f9c9e8-ce89-46d4-ab78-130bc57a4454.png)
+![Screen Shot 2023-02-10 at 3 15 56 PM](https://user-images.githubusercontent.com/63930644/218220156-b8331ba4-27e5-4edd-970d-29cb3ae7ea74.png)
+![Screen Shot 2023-02-10 at 3 16 09 PM](https://user-images.githubusercontent.com/63930644/218220176-54fb22b3-8b8a-4214-bd8f-e93f4cd0b4ef.png)
+![Screen Shot 2023-02-10 at 3 16 18 PM](https://user-images.githubusercontent.com/63930644/218220193-7b7a0278-4159-499b-aaf1-60aa988912f6.png)
+#Feature: Manage Spots
 ## User Stories
 * As an authenticated user, I want to be able to view the spots I have posted in one place.
 * As an authenticated user, I want to be able to update a spot I posted.
