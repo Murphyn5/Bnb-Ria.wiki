@@ -7,3 +7,7 @@
 ## Planning Phase 
 
 [API-Routes](https://github.com/Murphyn5/Bnb-RiA/wiki/API-Routes)
+
+[Database-schema-diagram](https://github.com/Murphyn5/Bnb-RiA/wiki/Database-schema-diagram)
+
+[Store-Shape](https://github.com/Murphyn5/Bnb-RiA/wiki/Store-Shape)
