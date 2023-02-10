@@ -1,4 +1,4 @@
-# Welcome to the Bnb-RiA wiki!
+# Welcome to the Bnb-Ria wiki!
 
 ## Live Project
 
