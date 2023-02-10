@@ -1,13 +1,13 @@
 # Feature: Landing Page - List of All Spots
 ## User Stories
 * As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
-Acceptance Criteria
+## Acceptance Criteria
 On the landing page of the site, I should see a tile list of all the spots.
-Each spot tile in the tile list should have a thumbnail image.
-Each spot tile in the tile list should have the name of the spot.
-Each spot tile in the tile list should have a star rating of "New" (if there are no review for that spot) or the average star rating of the spot as a decimal.
-Each spot tile in the tile list should have the price for the spot followed by the label "night".
-Clicking any part of the spot tile should navigate to that spot's detail page.
+* [] Each spot tile in the tile list should have a thumbnail image.
+* Each spot tile in the tile list should have the name of the spot.
+* Each spot tile in the tile list should have a star rating of "New" (if there are no review for that spot) or the average star rating of the spot as a decimal.
+* Each spot tile in the tile list should have the price for the spot followed by the label "night".
+* Clicking any part of the spot tile should navigate to that spot's detail page.
 Feature: View Spot Details
 User Stories
 As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
