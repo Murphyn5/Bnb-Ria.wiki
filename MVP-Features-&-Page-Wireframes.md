@@ -11,11 +11,11 @@ On the landing page of the site, I should see a tile list of all the spots.
 # Feature: View Spot Details
 ## User Stories
 * As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page with:
-* * The location, with the country
-* * 1-5 spot images
-* * The host's name
-* * A description
-* * The price
+> * The location, with the country
+> * 1-5 spot images
+> * The host's name
+> * A description
+> * The price
 * NOTE: Ratings and reviews will be covered in a separate feature.
 Acceptance Criteria
 On the spot's detail page, the following information should be present: a Heading <spot name>, Location: <city>, <state>, <country>, Images (1 large image and 4 small images), Text: Hosted by <first name>, <last name>, Paragraph: <description>, and the callout information box on the right, below the images.
