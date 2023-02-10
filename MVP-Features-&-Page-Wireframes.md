@@ -1,6 +1,6 @@
 # Feature: Landing Page - List of All Spots
 ## User Stories
-* As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
+* [ ] As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
 ## Acceptance Criteria
 On the landing page of the site, I should see a tile list of all the spots.
 * [x] Each spot tile in the tile list should have a thumbnail image.
