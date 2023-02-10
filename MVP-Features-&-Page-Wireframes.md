@@ -24,7 +24,7 @@ On the landing page of the site, I should see a tile list of all the spots.
 * The callout information box on the right of the spot's detail page should state the price for the spot followed by the label "night", and have a "Reserve" button.
 * When the "Reserve" button on the spot's detail page is clicked, it should open an alert with the text "Feature coming soon".
 ## WireFrame
-![Screen Shot 2023-02-10 at 2 51 05 PM](https://user-images.githubusercontent.com/63930644/218216126-192405f7-2b30-42aa-9347-42d80424eff3.png)
+![Screen Shot 2023-02-10 at 3 06 12 PM](https://user-images.githubusercontent.com/63930644/218219158-a332dc76-865f-4cd0-9bc1-1b9a81792fed.png)
 # Feature: View Rating and Reviews
 ## User Stories
 * As a site visitor or authenticated user, when viewing the home page, I want to see the rating of each spot (average rounded to 1 decimal place).
@@ -44,7 +44,7 @@ On the landing page of the site, I should see a tile list of all the spots.
 * Each review in the review list must include: The reviewer's first name, the month and the year that the review was posted (e.g. December 2022), and the review comment text.
 * If no reviews have been posted yet and the current user is logged-in and is NOT the owner of the spot, replace the reviews list with the text "Be the first to post a review!"
 ## WireFrame
-
+![Screen Shot 2023-02-10 at 3 07 03 PM](https://user-images.githubusercontent.com/63930644/218219239-ec0f18e6-b4ca-48cf-83c5-2014581f7ee3.png)
 # Feature: Create a New Spot
 ## User Stories
 * As an authenticated user, I want to create a spot to include in the listings.
