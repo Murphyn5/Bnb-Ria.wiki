@@ -5,7 +5,7 @@
 
 ## Live Project
 
-[Bnb-RiA](https://authenticate-me-g9po.onrender.com/)
+[Bnb-RiA](https://bnb-ria.onrender.com//)
 
 ## Planning Phase 
 
